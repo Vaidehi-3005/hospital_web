@@ -1,7 +1,7 @@
 import Navbar from '../../Components/Navbar/Navbar'
-import Hero from '../../Components/Home/Hero/Hero'
+import Hero from '../../Components/home/Hero/Hero'
 import PatientPhilosophy from '../../Components/About/PatientPhilosophy/PatientPhilosophy'
-import Gallery from '../../Components/Home/Gallery/Gallery'
+import Gallery from '../../Components/home/Gallery/Gallery'
 import Footer from '../../Components/Footer/Footer'
 import styles from './Home.module.css'
 

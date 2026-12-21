@@ -1,4 +1,4 @@
-import heroDentalImg from '../../../Assets/hero-dental-3d.png'
+import heroDentalImg from '../../../assets/hero-dental-3d.png'
 import typography from '../../../Styles/Typography.module.css'
 import styles from './Hero.module.css'
 

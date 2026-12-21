@@ -1,6 +1,6 @@
-import doctor1Img from '../../../Assets/doctor-1.jpg'
-import doctor2Img from '../../../Assets/doctor-2.jpg'
-import doctor3Img from '../../../Assets/doctor-3.jpg'
+import doctor1Img from '../../../assets/doctor-1.jpg'
+import doctor2Img from '../../../assets/doctor-2.jpg'
+import doctor3Img from '../../../assets/doctor-3.jpg'
 import typography from '../../../Styles/Typography.module.css'
 import styles from './DoctorsTeam.module.css'
 

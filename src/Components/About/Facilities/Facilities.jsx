@@ -1,4 +1,4 @@
-import facilityImg from '../../../Assets/about-facility.jpg'
+import facilityImg from '../../../assets/about-facility.jpg'
 import typography from '../../../Styles/Typography.module.css'
 import styles from './Facilities.module.css'
 

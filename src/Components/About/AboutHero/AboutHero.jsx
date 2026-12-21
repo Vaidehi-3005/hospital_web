@@ -1,4 +1,4 @@
-import aboutClinicImg from '../../../Assets/about-clinic-3d.png'
+import aboutClinicImg from '../../../assets/about-clinic-3d.png'
 import styles from './AboutHero.module.css'
 
 function PhoneIcon() {
