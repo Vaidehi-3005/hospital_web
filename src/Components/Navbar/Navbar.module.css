@@ -1,0 +1,339 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e3ecef;
+}
+
+.inner {
+  width: 100%;
+  max-width: 100%;
+  min-height: 74px;
+  margin: 0;
+  padding: 10px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Brand */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.logoMark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+
+.logoIcon {
+  width: 34px;
+  height: 32px;
+}
+
+.logoCaption {
+  margin-top: 2px;
+  font-size: 0.43rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #122d44;
+  text-transform: uppercase;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.clinicName {
+  font-size: 1.04rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: #102537;
+}
+
+.tagline {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #556b7d;
+}
+
+/* Center Nav */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navLink {
+  position: relative;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #2f4354;
+  white-space: nowrap;
+  padding: 6px 0;
+  transition: color 0.18s ease;
+}
+
+.navLink:hover {
+  color: #164e70;
+}
+
+.navLinkActive {
+  color: #164e70;
+  font-weight: 700;
+}
+
+.navLinkActive::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2.5px;
+  border-radius: 999px;
+  background: #239696;
+}
+
+/* Right Action Buttons */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.callBtn,
+.whatsappBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 15px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #ffffff;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.callBtn {
+  background: linear-gradient(180deg, #478493 0%, #2d6a7b 52%, #225465 100%);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow:
+    0 6px 14px rgba(34, 84, 101, 0.26),
+    0 0 0 2px rgba(71, 132, 147, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.callBtn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow:
+    0 9px 18px rgba(34, 84, 101, 0.32),
+    0 0 0 2px rgba(71, 132, 147, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.whatsappBtn {
+  background: linear-gradient(180deg, #54dca9 0%, #37cc92 52%, #28be83 100%);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 6px 14px rgba(40, 190, 131, 0.26),
+    0 0 0 2px rgba(84, 220, 169, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.36);
+}
+
+.whatsappBtn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow:
+    0 9px 18px rgba(40, 190, 131, 0.34),
+    0 0 0 2px rgba(84, 220, 169, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.ctaIcon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.ctaIconWa {
+  width: 17px;
+  height: 17px;
+}
+
+/* Mobile Toggle */
+.menuToggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #102537;
+  cursor: pointer;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.menuToggle:hover {
+  opacity: 0.75;
+}
+
+.menuToggle:focus-visible {
+  outline: 2px solid #239696;
+  outline-offset: 2px;
+}
+
+.menuToggle svg {
+  width: 24px;
+  height: 24px;
+}
+
+.mobilePanel {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1001;
+  padding: 16px 20px 20px;
+  background: #ffffff;
+  border-top: 1px solid #e3ecef;
+  border-bottom: 1px solid #d5e5e8;
+  box-shadow: 0 20px 44px rgba(14, 34, 52, 0.16);
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mobileLink {
+  display: inline-block;
+  width: fit-content;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1e3749;
+  transform-origin: left center;
+  transition: transform 0.2s ease, font-weight 0.2s ease, color 0.18s ease, text-decoration-color 0.2s ease;
+}
+
+.mobileLink:hover {
+  transform: scale(1.06);
+  font-weight: 700;
+  color: #164e70;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #239696;
+}
+
+.mobileLink.navLinkActive {
+  color: #164e70;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #239696;
+}
+
+.mobileLink.navLinkActive::after {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 1120px) {
+  .nav {
+    gap: 14px;
+  }
+
+  .navLink {
+    font-size: 0.82rem;
+  }
+
+  .callBtn,
+  .whatsappBtn {
+    padding: 0 12px;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 980px) {
+
+  .nav,
+  .actions {
+    display: none;
+  }
+
+  .menuToggle {
+    display: inline-flex;
+  }
+
+  .mobilePanel {
+    display: block;
+  }
+}
+
+@media (max-width: 520px) {
+  .inner {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .brand {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .logoIcon {
+    width: 30px;
+    height: 28px;
+  }
+
+  .clinicName {
+    font-size: 0.92rem;
+  }
+
+  .tagline {
+    font-size: 0.66rem;
+  }
+
+  .mobilePanel {
+    padding: 14px 16px 18px;
+  }
+}
+
+@media (max-width: 360px) {
+  .clinicName {
+    font-size: 0.84rem;
+  }
+
+  .tagline {
+    font-size: 0.62rem;
+  }
+
+  .menuToggle {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+  }
+}

@@ -1,0 +1,74 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-heading: 'Lora', serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --navy-950: #0e2234;
+  --navy-900: #102537;
+  --navy-brand: #194d70;
+  --navy-brand-dark: #143f5d;
+  --teal-soft: #d9efee;
+  --mint-bg: #f1f8f8;
+  --text-body: #465a6b;
+  --text-muted: #5a6f80;
+  --border-soft: #dce8ec;
+  --surface-white: #ffffff;
+  --whatsapp-start: #2fd66c;
+  --whatsapp-end: #1fba59;
+  --green-check: #23b463;
+  --gold-500: #f4b400;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f1f9f9;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  font-family: var(--font-sans);
+  color: var(--navy-900);
+  background:
+    radial-gradient(circle at 80% 10%, rgba(182, 229, 229, 0.34) 0%, transparent 28%),
+    radial-gradient(circle at 12% 38%, rgba(204, 238, 237, 0.28) 0%, transparent 30%),
+    radial-gradient(circle at 84% 68%, rgba(186, 231, 230, 0.3) 0%, transparent 28%),
+    radial-gradient(circle at 18% 90%, rgba(196, 236, 235, 0.24) 0%, transparent 30%),
+    linear-gradient(180deg, #fafefe 0%, #f1f9f9 48%, #edf7f7 100%);
+  min-height: 100svh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+  width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-heading);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}

@@ -1,0 +1,233 @@
+.section {
+  position: relative;
+  width: 100%;
+  padding: 58px 0 54px;
+  background: transparent;
+  overflow: visible;
+}
+
+.container {
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  margin-bottom: 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #d9e7ea;
+  box-shadow: 0 4px 12px rgba(17, 52, 70, 0.05);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1f394c;
+}
+
+.eyebrowIcon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--navy-950);
+  line-height: 1.16;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  max-width: 580px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-body);
+}
+
+/* 3 Columns */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 8px 14px;
+}
+
+.artWrap {
+  width: 146px;
+  height: 126px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 12px 22px rgba(34, 114, 126, 0.14));
+  transition: transform 0.25s ease;
+}
+
+.card:hover .artWrap {
+  transform: translateY(-4px);
+}
+
+.artWrap svg {
+  width: 100%;
+  height: 100%;
+}
+
+.cardTitle {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--navy-950);
+  letter-spacing: -0.015em;
+  margin-bottom: 10px;
+}
+
+.cardDesc {
+  max-width: 340px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-body);
+  margin-bottom: 16px;
+}
+
+.tagPill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #d5e6e8;
+  box-shadow: 0 3px 10px rgba(17, 52, 70, 0.04);
+  font-size: 0.77rem;
+  font-weight: 600;
+  color: #2b4759;
+}
+
+.tagItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tagDot {
+  margin: 0 4px;
+  color: #87a6b2;
+}
+
+.tagCheck {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+/* Bottom Centered WhatsApp Bar */
+.ctaBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 20px;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 14px 22px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #dce9ec;
+  box-shadow: 0 10px 26px rgba(17, 52, 70, 0.07);
+}
+
+.ctaText {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #233c4f;
+  text-align: center;
+}
+
+.waBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--whatsapp-start) 0%, var(--whatsapp-end) 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(31, 186, 89, 0.24);
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.waBtn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+.waIcon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.waText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.15;
+}
+
+.waText strong {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.waText small {
+  font-size: 0.68rem;
+  opacity: 0.92;
+}
+
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+}
+
+@media (max-width: 560px) {
+  .section {
+    padding: 46px 0 42px;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .ctaBar {
+    width: 100%;
+    padding: 14px 16px;
+  }
+
+  .waBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}
